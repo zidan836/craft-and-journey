@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio structure
+- Keep editable portfolio content and its sections in `src/features/portfolio`, composed as one continuous page by `/`; this keeps personal content separate from route wiring.

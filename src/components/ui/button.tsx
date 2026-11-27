@@ -10,6 +10,10 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
+        electric:
+          "bg-electric text-electric-foreground shadow-blue-glow hover:bg-electric/90 focus-visible:ring-electric",
+        glass:
+          "border border-border bg-surface/75 text-foreground backdrop-blur-md hover:bg-accent/70 hover:text-accent-foreground",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:
           "border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground",
