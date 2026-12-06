@@ -1,3 +1,5 @@
+import profilePhoto from "@/assets/zaidan-profile.png.asset.json";
+
 export type PortfolioProject = {
   title: string;
   description: string;
@@ -23,7 +25,7 @@ export const profile = {
   location: "Indonesia",
   interest: "Website Development",
   passion: "Learning New Skills",
-  photoUrl: "",
+  photoUrl: profilePhoto.url,
   email: "dannganteng216@gmail.com",
   github: "https://github.com/zidan836",
   instagram: "https://www.instagram.com/zdann_ta/",
