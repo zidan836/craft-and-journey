@@ -853,7 +853,7 @@ a {
   transform: translateY(-4px);
 }
 .project-image-wrap {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 2.15 / 1;
   overflow: hidden;
   border-block-end: 1px solid var(--border);
   background: var(--surface-deep);
@@ -872,6 +872,14 @@ a {
 .certificate-content {
   display: block;
   padding: 1.15rem;
+}
+.project-category {
+  margin: 0 0 0.45rem;
+  color: var(--electric);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 .project-title,
 .certificate-title {

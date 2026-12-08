@@ -483,7 +483,7 @@ export function PortfolioPage() {
             eyebrow="Selected work"
             title="Some Things I’ve Built."
             titleId="portfolio-title"
-            description="Personal and practice projects belong here as they take shape."
+            description="A few digital projects focused on learning, community, and useful experiences."
           />
           {projects.length > 0 ? (
             <div className="project-grid">
@@ -499,27 +499,40 @@ export function PortfolioPage() {
                     />
                   </div>
                   <div className="project-content">
+                    <p className="project-category">{project.category}</p>
                     <h3 className="project-title">{project.title}</h3>
                     <p className="project-description">{project.description}</p>
-                    <div className="project-tags">
-                      {project.technologies.map((technology) => (
-                        <span className="project-tag" key={technology}>
-                          {technology}
-                        </span>
-                      ))}
-                    </div>
-                    <div className="project-links">
-                      <Button asChild variant="glass" size="sm">
-                        <a href={project.demoUrl} target="_blank" rel="noreferrer noopener">
-                          Live demo <ArrowUpRight aria-hidden="true" />
-                        </a>
-                      </Button>
-                      <Button asChild variant="glass" size="sm">
-                        <a href={project.repositoryUrl} target="_blank" rel="noreferrer noopener">
-                          GitHub <Github aria-hidden="true" />
-                        </a>
-                      </Button>
-                    </div>
+                    {project.technologies.length > 0 ? (
+                      <div className="project-tags">
+                        {project.technologies.map((technology) => (
+                          <span className="project-tag" key={technology}>
+                            {technology}
+                          </span>
+                        ))}
+                      </div>
+                    ) : null}
+                    {project.demoUrl || project.repositoryUrl ? (
+                      <div className="project-links">
+                        {project.demoUrl ? (
+                          <Button asChild variant="glass" size="sm">
+                            <a href={project.demoUrl} target="_blank" rel="noreferrer noopener">
+                              Live demo <ArrowUpRight aria-hidden="true" />
+                            </a>
+                          </Button>
+                        ) : null}
+                        {project.repositoryUrl ? (
+                          <Button asChild variant="glass" size="sm">
+                            <a
+                              href={project.repositoryUrl}
+                              target="_blank"
+                              rel="noreferrer noopener"
+                            >
+                              Source code <Github aria-hidden="true" />
+                            </a>
+                          </Button>
+                        ) : null}
+                      </div>
+                    ) : null}
                   </div>
                 </article>
               ))}
