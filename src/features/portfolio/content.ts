@@ -1,7 +1,8 @@
-import profilePhoto from "@/assets/zaidan-profile.png.asset.json";
-import rumahTahfidzImage from "@/assets/rumah-tahfidz-mafaza.jpg.asset.json";
-import pohonKebaikanImage from "@/assets/pohon-kebaikan.png.asset.json";
-import bantuKitaImage from "@/assets/bantukita.png.asset.json";
+
+import profilePhoto from "@/assets/zidan.png";
+import rumahTahfidzImage from "@/assets/rumah-tahfidz-mafaza.jpeg";
+import pohonKebaikanImage from "@/assets/pohonkebaikan.png";
+import bantuKitaImage from "@/assets/bantukita.png";
 
 export type PortfolioProject = {
   title: string;
@@ -29,7 +30,7 @@ export const profile = {
   location: "Indonesia",
   interest: "Website Development",
   passion: "Learning New Skills",
-  photoUrl: profilePhoto.url,
+  photoUrl: profilePhoto,
   email: "dannganteng216@gmail.com",
   github: "https://github.com/zidan836",
   instagram: "https://www.instagram.com/zdann_ta/",
@@ -74,7 +75,7 @@ export const projects: PortfolioProject[] = [
     category: "Web Development",
     description:
       "An educational website designed to introduce Rumah Tahfidz Mafaza, showcase its learning programs, highlight its advantages, and provide easy access to contact and registration information.",
-    image: rumahTahfidzImage.url,
+    image: rumahTahfidzImage,
     imageAlt: "Rumah Tahfidz Mafaza website homepage",
     technologies: [],
   },
@@ -83,7 +84,7 @@ export const projects: PortfolioProject[] = [
     category: "Web Development",
     description:
       "An interactive digital garden platform that encourages people to spread kindness. Users can plant virtual acts of kindness and watch their contributions grow into a meaningful digital tree.",
-    image: pohonKebaikanImage.url,
+    image: pohonKebaikanImage,
     imageAlt: "Pohon Kebaikan digital garden website homepage",
     technologies: [],
   },
@@ -92,7 +93,7 @@ export const projects: PortfolioProject[] = [
     category: "Web Development",
     description:
       "A social assistance platform designed to connect people in need with available support. It provides a simple way for users to find assistance and submit requests for help.",
-    image: bantuKitaImage.url,
+    image: bantuKitaImage,
     imageAlt: "BantuKita social assistance website homepage",
     technologies: [],
   },

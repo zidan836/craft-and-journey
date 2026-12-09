@@ -1,3 +1,5 @@
+import rumahTahfidzMafazaImage from "@/rumah-tahfidz-mafaza.jpeg";
+import rumahTahfidzMafazaImage from "@/assets/rumah-tahfidz-mafaza.jpeg";
 import js from "@eslint/js";
 import eslintPluginPrettier from "eslint-plugin-prettier/recommended";
 import globals from "globals";
